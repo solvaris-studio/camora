@@ -78,17 +78,6 @@ adb install -r app/build/outputs/apk/full/debug/app-full-debug.apk
 
 В Camora нет аккаунта, рекламы и аналитики, и она ничего не отправляет разработчику, если вы сами не выберете «Отправить отзыв». [Политика конфиденциальности](https://solvaris-studio.github.io/camora/privacy.html)
 
-## 💜 Поддержать проект
-
-Camora бесплатна и с открытым кодом. Если она вам полезна, можно поддержать разработку:
-
-<p align="center">
-  <a href="https://github.com/sponsors/DrummingBird1"><img alt="GitHub Sponsors" src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
-  <a href="https://www.patreon.com/c/Solvaris"><img alt="Patreon" src="https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white"></a>
-  <a href="https://ko-fi.com/solvaris1"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white"></a>
-  <a href="https://buymeacoffee.com/solvaris"><img alt="Buy Me a Coffee" src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"></a>
-</p>
-
 ## 🤝 Участие
 
 Сообщения об ошибках, идеи и pull request приветствуются. Сначала прочитайте CONTRIBUTING.md.
@@ -97,4 +86,29 @@ Camora бесплатна и с открытым кодом. Если она в�
 
 Apache License 2.0. Сторонние компоненты и их лицензии перечислены в приложении (Настройки, Инструменты, Лицензии открытого ПО).
 
-Made by Solvaris · [More games, extensions and tools](https://solvaris-website.pages.dev)
+<!-- solvaris-links:start -->
+
+---
+
+<p align="center">
+  <b>Создано Solvaris</b><br>
+  <a href="https://solvaris-website.pages.dev/ru/projects/camora/">Страница проекта</a> · <a href="https://solvaris-website.pages.dev/ru/">Другие приложения, игры и расширения</a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/@solvaris-studio"><img src="https://img.shields.io/badge/YouTube-FF0000?logo=youtube&amp;logoColor=white" alt="YouTube"></a>
+  <a href="https://www.instagram.com/sol.varis/"><img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+  <a href="https://www.tiktok.com/@solvaris1"><img src="https://img.shields.io/badge/TikTok-000000?logo=tiktok&amp;logoColor=white" alt="TikTok"></a>
+</p>
+
+<p align="center">
+  Проект бесплатный. Если он вам полезен, можно поддержать разработку:
+</p>
+
+<p align="center">
+  <a href="https://ko-fi.com/solvaris1"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?logo=kofi&amp;logoColor=white" alt="Ko-fi"></a>
+  <a href="https://buymeacoffee.com/solvaris"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee"></a>
+  <a href="https://www.patreon.com/c/Solvaris"><img src="https://img.shields.io/badge/Patreon-FF424D?logo=patreon&amp;logoColor=white" alt="Patreon"></a>
+</p>
+
+<!-- solvaris-links:end -->

@@ -78,17 +78,6 @@ adb install -r app/build/outputs/apk/full/debug/app-full-debug.apk
 
 Camora não tem conta, anúncios nem análises, e não envia nada ao desenvolvedor, a menos que você escolha “Enviar feedback”. [Política de privacidade](https://solvaris-studio.github.io/camora/privacy.html)
 
-## 💜 Apoie o projeto
-
-Camora é gratuito e de código aberto. Se for útil para você, apoie o desenvolvimento:
-
-<p align="center">
-  <a href="https://github.com/sponsors/DrummingBird1"><img alt="GitHub Sponsors" src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
-  <a href="https://www.patreon.com/c/Solvaris"><img alt="Patreon" src="https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white"></a>
-  <a href="https://ko-fi.com/solvaris1"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white"></a>
-  <a href="https://buymeacoffee.com/solvaris"><img alt="Buy Me a Coffee" src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"></a>
-</p>
-
 ## 🤝 Contribuir
 
 Relatos de bugs, ideias e pull requests são bem-vindos. Leia o CONTRIBUTING.md primeiro.
@@ -97,4 +86,29 @@ Relatos de bugs, ideias e pull requests são bem-vindos. Leia o CONTRIBUTING.md 
 
 Apache License 2.0. Componentes de terceiros e suas licenças estão no app (Configurações, Ferramentas, Licenças de código aberto).
 
-Made by Solvaris · [More games, extensions and tools](https://solvaris-website.pages.dev)
+<!-- solvaris-links:start -->
+
+---
+
+<p align="center">
+  <b>Feito por Solvaris</b><br>
+  <a href="https://solvaris-website.pages.dev/pt/projects/camora/">Página do projeto</a> · <a href="https://solvaris-website.pages.dev/pt/">Mais aplicativos, jogos e extensões</a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/@solvaris-studio"><img src="https://img.shields.io/badge/YouTube-FF0000?logo=youtube&amp;logoColor=white" alt="YouTube"></a>
+  <a href="https://www.instagram.com/sol.varis/"><img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+  <a href="https://www.tiktok.com/@solvaris1"><img src="https://img.shields.io/badge/TikTok-000000?logo=tiktok&amp;logoColor=white" alt="TikTok"></a>
+</p>
+
+<p align="center">
+  Este projeto é gratuito. Se ele ajuda você, é possível apoiar o desenvolvimento:
+</p>
+
+<p align="center">
+  <a href="https://ko-fi.com/solvaris1"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?logo=kofi&amp;logoColor=white" alt="Ko-fi"></a>
+  <a href="https://buymeacoffee.com/solvaris"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee"></a>
+  <a href="https://www.patreon.com/c/Solvaris"><img src="https://img.shields.io/badge/Patreon-FF424D?logo=patreon&amp;logoColor=white" alt="Patreon"></a>
+</p>
+
+<!-- solvaris-links:end -->
