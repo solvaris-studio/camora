@@ -64,8 +64,6 @@ const T = {
     privacy: 'Privacy',
     privacyText: 'Camora has no account, no ads and no analytics, and sends nothing to its developer unless you choose Send feedback.',
     privacyLink: 'Read the privacy policy',
-    support: 'Support the project',
-    supportText: 'Camora is free and open source. If it is useful to you, you can support its development:',
     contribute: 'Contributing',
     contributeText: 'Bug reports, ideas and pull requests are welcome. Please read CONTRIBUTING.md first.',
     license: 'License',
@@ -114,8 +112,6 @@ const T = {
     privacy: 'פרטיות',
     privacyText: 'ל-Camora אין חשבון, אין פרסומות ואין אנליטיקה, והיא לא שולחת שום דבר למפתח, אלא אם בוחרים בעצמכם "שליחת משוב".',
     privacyLink: 'למדיניות הפרטיות',
-    support: 'תמיכה בפרויקט',
-    supportText: 'Camora חינמית ובקוד פתוח. אם היא עוזרת לך, אפשר לתמוך בפיתוח:',
     contribute: 'תרומה לקוד',
     contributeText: 'דיווחי באגים, רעיונות ובקשות משיכה יתקבלו בשמחה. קודם כדאי לקרוא את CONTRIBUTING.md.',
     license: 'רישיון',
@@ -164,8 +160,6 @@ const T = {
     privacy: 'الخصوصية',
     privacyText: 'لا حساب ولا إعلانات ولا تحليلات في Camora، ولا يرسل شيئًا إلى المطوّر إلا إذا اخترت "إرسال ملاحظات" بنفسك.',
     privacyLink: 'اقرأ سياسة الخصوصية',
-    support: 'ادعم المشروع',
-    supportText: 'Camora مجاني ومفتوح المصدر. إن كان مفيدًا لك يمكنك دعم تطويره:',
     contribute: 'المساهمة',
     contributeText: 'نرحب بتقارير الأخطاء والأفكار وطلبات الدمج. اقرأ CONTRIBUTING.md أولًا.',
     license: 'الترخيص',
@@ -214,8 +208,6 @@ const T = {
     privacy: 'Приватность',
     privacyText: 'В Camora нет аккаунта, рекламы и аналитики, и она ничего не отправляет разработчику, если вы сами не выберете «Отправить отзыв».',
     privacyLink: 'Политика конфиденциальности',
-    support: 'Поддержать проект',
-    supportText: 'Camora бесплатна и с открытым кодом. Если она вам полезна, можно поддержать разработку:',
     contribute: 'Участие',
     contributeText: 'Сообщения об ошибках, идеи и pull request приветствуются. Сначала прочитайте CONTRIBUTING.md.',
     license: 'Лицензия',
@@ -264,8 +256,6 @@ const T = {
     privacy: 'Privacidad',
     privacyText: 'Camora no tiene cuenta, anuncios ni analítica, y no envía nada a su desarrollador salvo que elijas «Enviar comentarios».',
     privacyLink: 'Política de privacidad',
-    support: 'Apoya el proyecto',
-    supportText: 'Camora es gratuita y de código abierto. Si te resulta útil, puedes apoyar su desarrollo:',
     contribute: 'Contribuir',
     contributeText: 'Informes de errores, ideas y pull requests son bienvenidos. Lee CONTRIBUTING.md primero.',
     license: 'Licencia',
@@ -314,8 +304,6 @@ const T = {
     privacy: 'Vie privée',
     privacyText: 'Camora n’a ni compte, ni publicité, ni statistiques, et n’envoie rien à son développeur, sauf si vous choisissez « Envoyer un avis ».',
     privacyLink: 'Politique de confidentialité',
-    support: 'Soutenir le projet',
-    supportText: 'Camora est gratuite et open source. Si elle vous est utile, vous pouvez soutenir son développement :',
     contribute: 'Contribuer',
     contributeText: 'Rapports de bugs, idées et pull requests sont les bienvenus. Lisez d’abord CONTRIBUTING.md.',
     license: 'Licence',
@@ -364,8 +352,6 @@ const T = {
     privacy: 'Datenschutz',
     privacyText: 'Camora hat kein Konto, keine Werbung und keine Analyse und sendet nichts an den Entwickler, außer du wählst „Feedback senden“.',
     privacyLink: 'Datenschutzerklärung',
-    support: 'Projekt unterstützen',
-    supportText: 'Camora ist kostenlos und Open Source. Wenn sie dir hilft, kannst du die Entwicklung unterstützen:',
     contribute: 'Mitmachen',
     contributeText: 'Fehlerberichte, Ideen und Pull Requests sind willkommen. Bitte zuerst CONTRIBUTING.md lesen.',
     license: 'Lizenz',
@@ -414,8 +400,6 @@ const T = {
     privacy: 'Privacidade',
     privacyText: 'Camora não tem conta, anúncios nem análises, e não envia nada ao desenvolvedor, a menos que você escolha “Enviar feedback”.',
     privacyLink: 'Política de privacidade',
-    support: 'Apoie o projeto',
-    supportText: 'Camora é gratuito e de código aberto. Se for útil para você, apoie o desenvolvimento:',
     contribute: 'Contribuir',
     contributeText: 'Relatos de bugs, ideias e pull requests são bem-vindos. Leia o CONTRIBUTING.md primeiro.',
     license: 'Licença',
@@ -442,12 +426,6 @@ function readme(lang) {
   const feats = t.f.map(([icon, title, text]) => `| ${icon} | **${title}** | ${text} |`).join('\n');
   const screens = ['1-cameras', '2-stream', '3-recordings', '4-settings']
     .map((s) => `<img src="${base}assets/store/screenshots/${shotLang}-${s}.png" width="23%" alt="">`).join('\n  ');
-  // Donation links live in assets/brand/brand.json so the website uses the same list.
-  const donateList = brand.donate || [];
-  const badge = (d) => `https://img.shields.io/badge/${encodeURIComponent(d.name).replace(/-/g, '--')}-${d.color}?style=for-the-badge&logo=${d.logo}&logoColor=${d.logoColor}`;
-  const donate = donateList.length
-    ? `## 💜 ${t.support}\n\n${t.supportText}\n\n<p align="center">\n${donateList.map((d) => `  <a href="${d.url}"><img alt="${d.name}" src="${badge(d)}"></a>`).join('\n')}\n</p>\n\n`
-    : '';
   return `<div align="center">
 
 <img src="${base}assets/brand/banner.png" width="100%" alt="Camora: ${t.tagline}">
@@ -509,20 +487,26 @@ ${t.docList.map(([f, d]) => `- [${f}](${base}${f}): ${d}`).join('\n')}
 
 ${t.privacyText} [${t.privacyLink}](${site}${lang === 'he' ? 'he/' : ''}privacy.html)
 
-${donate}## 🤝 ${t.contribute}
+## 🤝 ${t.contribute}
 
 ${t.contributeText}
 
 ## 📄 ${t.license}
 
 ${t.licenseText}
-
-${lang === 'he'
-  ? 'נוצר על ידי Solvaris · [עוד משחקים, תוספים וכלים](https://solvaris-website.pages.dev/he/)'
-  : 'Made by Solvaris · [More games, extensions and tools](https://solvaris-website.pages.dev)'}
 ${dirClose}`;
 }
 
 fs.mkdirSync(path.join(outDir, 'docs', 'readme'), { recursive: true });
-for (const [code, , file] of langs) fs.writeFileSync(path.join(outDir, file), readme(code));
+// The link block at the end (site, social pages, donations) is shared by all Solvaris repositories and is written
+// between two comments by a script outside this repository. Keep it as it is in the file that is there now.
+const linkBlock = (file) => {
+  if (!fs.existsSync(file)) return '';
+  const found = fs.readFileSync(file, 'utf8').match(/<!-- solvaris-links:start -->[\s\S]*<!-- solvaris-links:end -->/);
+  return found ? `\n${found[0].replace(/\r\n/g, '\n')}\n` : '';
+};
+for (const [code, , file] of langs) {
+  const target = path.join(outDir, file);
+  fs.writeFileSync(target, readme(code) + linkBlock(target));
+}
 console.log(`wrote ${langs.length} READMEs to ${outDir}`);
